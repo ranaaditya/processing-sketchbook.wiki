@@ -2,7 +2,7 @@
 
 # Contributor's Guide
 
-- Fork [this](https://github.com/ranaaditya/processing-sketchbook) repo
+- [Fork](https://github.com/ranaaditya/processing-sketchbook/fork) this repo
 - Clone into your local
 - Make a new directory
 - Add **sketch.pde** and assosiated files
